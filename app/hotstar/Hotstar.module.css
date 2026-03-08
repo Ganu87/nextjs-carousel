@@ -1,0 +1,60 @@
+body {
+  background: #0f1014;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* main layout */
+.ott {
+  max-width: 1000px;
+  margin: auto;
+  padding-top: 20px;
+}
+
+/* main player */
+.mainVideo {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: black;
+  margin-bottom: 20px;
+}
+
+#main-player iframe {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* row */
+.videoRow {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+/* cards */
+.card {
+  min-width: 180px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.card p {
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* active highlight */
+.activeCard {
+  outline: 3px solid #1f80ff;
+  border-radius: 8px;
+}
